@@ -1,0 +1,50 @@
+{
+  "TotalWords": 20,
+  "TotalSentences": 3,
+  "TotalParagraphs": 3,
+  "AverageSentenceLength": 6.666666666666667,
+  "AverageWordLength": 4.2,
+  "DifficultyLevel": "Easy",
+  "TopWords": [
+    {
+      "Word": "to",
+      "Frequency": 2
+    },
+    {
+      "Word": "text",
+      "Frequency": 2
+    },
+    {
+      "Word": "welcome",
+      "Frequency": 1
+    },
+    {
+      "Word": "a",
+      "Frequency": 1
+    },
+    {
+      "Word": "upload",
+      "Frequency": 1
+    },
+    {
+      "Word": "or",
+      "Frequency": 1
+    },
+    {
+      "Word": "here",
+      "Frequency": 1
+    },
+    {
+      "Word": "anything",
+      "Frequency": 1
+    },
+    {
+      "Word": "type",
+      "Frequency": 1
+    },
+    {
+      "Word": "analyzing",
+      "Frequency": 1
+    }
+  ]
+}

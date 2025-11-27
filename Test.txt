@@ -1,0 +1,5 @@
+F# is a functional programming language. Functional programming is great for data analysis. 
+I love writing code in F# because it is concise and clean. 
+The code is easy to read. 
+Data science requires good tools, and F# is a powerful tool. 
+Learning F# is fun.

@@ -1,0 +1,47 @@
+{
+  "TotalWords": 46,
+  "TotalSentences": 6,
+  "AverageSentenceLength": 7.666666666666667,
+  "TopWords": [
+    {
+      "Word": "is",
+      "Frequency": 6
+    },
+    {
+      "Word": "f#",
+      "Frequency": 4
+    },
+    {
+      "Word": "code",
+      "Frequency": 2
+    },
+    {
+      "Word": "data",
+      "Frequency": 2
+    },
+    {
+      "Word": "and",
+      "Frequency": 2
+    },
+    {
+      "Word": "functional",
+      "Frequency": 2
+    },
+    {
+      "Word": "a",
+      "Frequency": 2
+    },
+    {
+      "Word": "programming",
+      "Frequency": 2
+    },
+    {
+      "Word": "tool",
+      "Frequency": 1
+    },
+    {
+      "Word": "powerful",
+      "Frequency": 1
+    }
+  ]
+}
